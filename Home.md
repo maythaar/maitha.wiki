@@ -1,7 +1,7 @@
 Welcome to the Travel Guide wiki!
 
 # Home
-Travel Guide is an android application for all the people who want to travel to a new city. the provide theme with the imoprtant services.
+Travel Guide is an android application for all the people who want to travel to a new city and provide theme with the imoprtant services.
 
 # How to download!
 you can download the binary file from here 
